@@ -148,6 +148,9 @@ export default function LandingPage() {
       ]}
       title="Real-World Impact"
       description="Quantifiable growth for premium partners."
+      buttons={[
+        { text: "Partner With Us", href: "#contact" }
+      ]}
     />
   </div>
 
