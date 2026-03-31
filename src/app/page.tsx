@@ -65,7 +65,7 @@ export default function LandingPage() {
           handle: "@arivers",
           testimonial: "The scale we achieved in 6 months was unprecedented. Pure talent.",
           rating: 5,
-          imageSrc: "https://webuild-dev.s3.eu-north-1.amazonaws.com/users/user_3Bhd3tnR6Ef3j2OxNQUqTKBTN2s/a-high-end-premium-social-media-agency-h-1774945183013-4b126bd4.png",
+          imageSrc: "https://webuild-dev.s3.eu-north-1.amazonaws.com/users/user_3Bhd3tnR6Ef3j2OxNQUqTKBTN2s/a-high-end-premium-social-media-agency-h-1774945183013-4b126bd4.png?_wi=1",
           imageAlt: "A high-end, premium social media agency hero scene. Abstract digital connectivity, holographic nodes",
         },
         {
@@ -89,7 +89,7 @@ export default function LandingPage() {
           handle: "@sarahv",
           testimonial: "Transformed our digital presence into a revenue powerhouse.",
           rating: 5,
-          imageSrc: "https://webuild-dev.s3.eu-north-1.amazonaws.com/users/user_3Bhd3tnR6Ef3j2OxNQUqTKBTN2s/creative-content-strategy-concept-floati-1774945187013-00039eff.png",
+          imageSrc: "https://webuild-dev.s3.eu-north-1.amazonaws.com/users/user_3Bhd3tnR6Ef3j2OxNQUqTKBTN2s/creative-content-strategy-concept-floati-1774945187013-00039eff.png?_wi=1",
           imageAlt: "Creative content strategy concept, floating digital assets, professional aesthetic, blue and dark pu",
         },
         {
@@ -107,7 +107,7 @@ export default function LandingPage() {
           href: "#contact",
         },
       ]}
-      imageSrc="https://webuild-dev.s3.eu-north-1.amazonaws.com/users/user_3Bhd3tnR6Ef3j2OxNQUqTKBTN2s/a-high-end-premium-social-media-agency-h-1774945183013-4b126bd4.png"
+      imageSrc="https://webuild-dev.s3.eu-north-1.amazonaws.com/users/user_3Bhd3tnR6Ef3j2OxNQUqTKBTN2s/a-high-end-premium-social-media-agency-h-1774945183013-4b126bd4.png?_wi=2"
       imageAlt="Premium agency hero visual"
       mediaAnimation="blur-reveal"
       avatars={[
@@ -196,7 +196,7 @@ export default function LandingPage() {
           content: "Cinematic social media assets delivered at scale.",
         },
       ]}
-      imageSrc="https://webuild-dev.s3.eu-north-1.amazonaws.com/users/user_3Bhd3tnR6Ef3j2OxNQUqTKBTN2s/creative-content-strategy-concept-floati-1774945187013-00039eff.png"
+      imageSrc="https://webuild-dev.s3.eu-north-1.amazonaws.com/users/user_3Bhd3tnR6Ef3j2OxNQUqTKBTN2s/creative-content-strategy-concept-floati-1774945187013-00039eff.png?_wi=2"
       mediaAnimation="slide-up"
     />
   </div>
@@ -238,7 +238,7 @@ export default function LandingPage() {
           name: "Sarah J.",
           handle: "@sarahj",
           testimonial: "AgencyElite turned our social presence into our strongest revenue driver.",
-          imageSrc: "https://webuild-dev.s3.eu-north-1.amazonaws.com/users/user_3Bhd3tnR6Ef3j2OxNQUqTKBTN2s/professional-headshot-of-a-business-exec-1774945182140-b28a8a84.png",
+          imageSrc: "https://webuild-dev.s3.eu-north-1.amazonaws.com/users/user_3Bhd3tnR6Ef3j2OxNQUqTKBTN2s/professional-headshot-of-a-business-exec-1774945182140-b28a8a84.png?_wi=1",
         },
         {
           id: "t2",
@@ -266,7 +266,7 @@ export default function LandingPage() {
           name: "Elena R.",
           handle: "@elena",
           testimonial: "A transformation that far exceeded our original KPI goals.",
-          imageSrc: "https://webuild-dev.s3.eu-north-1.amazonaws.com/users/user_3Bhd3tnR6Ef3j2OxNQUqTKBTN2s/professional-headshot-of-a-business-exec-1774945182140-b28a8a84.png",
+          imageSrc: "https://webuild-dev.s3.eu-north-1.amazonaws.com/users/user_3Bhd3tnR6Ef3j2OxNQUqTKBTN2s/professional-headshot-of-a-business-exec-1774945182140-b28a8a84.png?_wi=2",
         },
       ]}
       title="Voices of Success"
