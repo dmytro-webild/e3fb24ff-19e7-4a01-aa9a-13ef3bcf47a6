@@ -40,8 +40,8 @@ export default function ServicesPage() {
                 useInvertedBackground={false}
                 features={[
                     { id: 1, title: "Social Strategy", description: "Data-driven blueprints for brand positioning.", imageSrc: "https://webuild-dev.s3.eu-north-1.amazonaws.com/users/user_3Bhd3tnR6Ef3j2OxNQUqTKBTN2s/creative-content-strategy-concept-floati-1774945187013-00039eff.png?_wi=2" },
-                    { id: 2, title: "Influencer Relations", description: "High-tier partnership management and execution.", imageSrc: "https://webuild-dev.s3.eu-north-1.amazonaws.com/users/user_3Bhd3tnR6Ef3j2OxNQUqTKBTN2s/iconographic-representation-of-social-me-1774945182177-a898ed98.png" },
-                    { id: 3, title: "Content Production", description: "High-fidelity visual content that drives engagement.", imageSrc: "https://webuild-dev.s3.eu-north-1.amazonaws.com/users/user_3Bhd3tnR6Ef3j2OxNQUqTKBTN2s/advertising-performance-concept-digital--1774945182794-01987f17.png" }
+                    { id: 2, title: "Influencer Relations", description: "High-tier partnership management and execution.", imageSrc: "https://webuild-dev.s3.eu-north-1.amazonaws.com/users/user_3Bhd3tnR6Ef3j2OxNQUqTKBTN2s/iconographic-representation-of-social-me-1774945182177-a898ed98.png?_wi=2" },
+                    { id: 3, title: "Content Production", description: "High-fidelity visual content that drives engagement.", imageSrc: "https://webuild-dev.s3.eu-north-1.amazonaws.com/users/user_3Bhd3tnR6Ef3j2OxNQUqTKBTN2s/advertising-performance-concept-digital--1774945182794-01987f17.png?_wi=2" }
                 ]}
             />
         </div>
