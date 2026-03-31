@@ -48,7 +48,7 @@ export default function LandingPage() {
       title="Scaling Premium Brands Through Bespoke Social Architecture"
       description="We architect high-impact social media narratives for the world's most ambitious brands. Data-driven, creative-first, and results-obsessed."
       background={{ variant: "rotated-rays-animated" }}
-      buttons={[{ text: "Start Partnership", href: "#contact" }]}
+      buttons={[{ text: "Apply for Consultation", href: "#contact" }]}
       carouselItems={[
         { id: "c1", imageSrc: "https://webuild-dev.s3.eu-north-1.amazonaws.com/users/user_3Bhd3tnR6Ef3j2OxNQUqTKBTN2s/a-high-end-premium-social-media-agency-h-1774945183013-4b126bd4.png?_wi=1" },
         { id: "c2", imageSrc: "https://webuild-dev.s3.eu-north-1.amazonaws.com/users/user_3Bhd3tnR6Ef3j2OxNQUqTKBTN2s/professional-team-working-in-a-modern-lu-1774945182632-8b571e7d.png" },
