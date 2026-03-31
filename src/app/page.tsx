@@ -53,7 +53,7 @@ export default function LandingPage() {
       testimonials={[
         {
           name: "Alex Rivers",          handle: "@arivers",          testimonial: "The scale we achieved in 6 months was unprecedented. Pure talent.",          rating: 5,
-          imageSrc: "https://webuild-dev.s3.eu-north-1.amazonaws.com/users/user_3Bhd3tnR6Ef3j2OxNQUqTKBTN2s/a-high-end-premium-social-media-agency-h-1774945183013-4b126bd4.png",          imageAlt: "A high-end, premium social media agency hero scene. Abstract digital connectivity, holographic nodes"},
+          imageSrc: "https://webuild-dev.s3.eu-north-1.amazonaws.com/users/user_3Bhd3tnR6Ef3j2OxNQUqTKBTN2s/a-high-end-premium-social-media-agency-h-1774945183013-4b126bd4.png?_wi=1",          imageAlt: "A high-end, premium social media agency hero scene. Abstract digital connectivity, holographic nodes"},
         {
           name: "Maria Lopez",          handle: "@mlopez",          testimonial: "Elite level creativity and strategy. A game changer for our brand.",          rating: 5,
           imageSrc: "https://webuild-dev.s3.eu-north-1.amazonaws.com/users/user_3Bhd3tnR6Ef3j2OxNQUqTKBTN2s/professional-team-working-in-a-modern-lu-1774945182632-8b571e7d.png",          imageAlt: "Professional team working in a modern, luxury high-tech office. Deep blue ambient lighting, architec"},
@@ -62,7 +62,7 @@ export default function LandingPage() {
           imageSrc: "https://webuild-dev.s3.eu-north-1.amazonaws.com/users/user_3Bhd3tnR6Ef3j2OxNQUqTKBTN2s/iconographic-representation-of-social-me-1774945182177-a898ed98.png",          imageAlt: "Iconographic representation of social media growth, analytics charts glowing in blue and neon on a d"},
         {
           name: "Sarah V.",          handle: "@sarahv",          testimonial: "Transformed our digital presence into a revenue powerhouse.",          rating: 5,
-          imageSrc: "https://webuild-dev.s3.eu-north-1.amazonaws.com/users/user_3Bhd3tnR6Ef3j2OxNQUqTKBTN2s/creative-content-strategy-concept-floati-1774945187013-00039eff.png",          imageAlt: "Creative content strategy concept, floating digital assets, professional aesthetic, blue and dark pu"},
+          imageSrc: "https://webuild-dev.s3.eu-north-1.amazonaws.com/users/user_3Bhd3tnR6Ef3j2OxNQUqTKBTN2s/creative-content-strategy-concept-floati-1774945187013-00039eff.png?_wi=1",          imageAlt: "Creative content strategy concept, floating digital assets, professional aesthetic, blue and dark pu"},
         {
           name: "David Thorne",          handle: "@dthorne",          testimonial: "The best creative partners we've had in 10 years of business.",          rating: 5,
           imageSrc: "https://webuild-dev.s3.eu-north-1.amazonaws.com/users/user_3Bhd3tnR6Ef3j2OxNQUqTKBTN2s/advertising-performance-concept-digital--1774945182794-01987f17.png",          imageAlt: "Advertising performance concept, digital arrows upward, premium aesthetic, blue gradient lights."},
@@ -71,7 +71,7 @@ export default function LandingPage() {
         {
           text: "Start Partnership",          href: "#contact"},
       ]}
-      imageSrc="https://webuild-dev.s3.eu-north-1.amazonaws.com/users/user_3Bhd3tnR6Ef3j2OxNQUqTKBTN2s/a-high-end-premium-social-media-agency-h-1774945183013-4b126bd4.png"
+      imageSrc="https://webuild-dev.s3.eu-north-1.amazonaws.com/users/user_3Bhd3tnR6Ef3j2OxNQUqTKBTN2s/a-high-end-premium-social-media-agency-h-1774945183013-4b126bd4.png?_wi=2"
       imageAlt="Premium agency hero visual"
       mediaAnimation="blur-reveal"
       avatars={[
@@ -127,7 +127,7 @@ export default function LandingPage() {
         {
           id: "s3",          title: "Content Production",          content: "Cinematic social media assets delivered at scale."},
       ]}
-      imageSrc="https://webuild-dev.s3.eu-north-1.amazonaws.com/users/user_3Bhd3tnR6Ef3j2OxNQUqTKBTN2s/creative-content-strategy-concept-floati-1774945187013-00039eff.png"
+      imageSrc="https://webuild-dev.s3.eu-north-1.amazonaws.com/users/user_3Bhd3tnR6Ef3j2OxNQUqTKBTN2s/creative-content-strategy-concept-floati-1774945187013-00039eff.png?_wi=2"
       mediaAnimation="slide-up"
     />
   </div>
@@ -158,7 +158,7 @@ export default function LandingPage() {
       animationType="blur-reveal"
       testimonials={[
         {
-          id: "t1",          name: "Sarah J.",          handle: "@sarahj",          testimonial: "AgencyElite turned our social presence into our strongest revenue driver.",          imageSrc: "https://webuild-dev.s3.eu-north-1.amazonaws.com/users/user_3Bhd3tnR6Ef3j2OxNQUqTKBTN2s/professional-headshot-of-a-business-exec-1774945182140-b28a8a84.png"},
+          id: "t1",          name: "Sarah J.",          handle: "@sarahj",          testimonial: "AgencyElite turned our social presence into our strongest revenue driver.",          imageSrc: "https://webuild-dev.s3.eu-north-1.amazonaws.com/users/user_3Bhd3tnR6Ef3j2OxNQUqTKBTN2s/professional-headshot-of-a-business-exec-1774945182140-b28a8a84.png?_wi=1"},
         {
           id: "t2",          name: "Mark D.",          handle: "@markd",          testimonial: "The level of strategic foresight is unmatched in the industry.",          imageSrc: "https://webuild-dev.s3.eu-north-1.amazonaws.com/users/user_3Bhd3tnR6Ef3j2OxNQUqTKBTN2s/professional-headshot-of-a-female-entrep-1774945182545-1db22682.png"},
         {
@@ -166,7 +166,7 @@ export default function LandingPage() {
         {
           id: "t4",          name: "Ryan B.",          handle: "@ryanb",          testimonial: "Exceptional team. Results speak for themselves.",          imageSrc: "https://webuild-dev.s3.eu-north-1.amazonaws.com/users/user_3Bhd3tnR6Ef3j2OxNQUqTKBTN2s/professional-headshot-of-a-marketing-man-1774945182710-81eb47a4.png"},
         {
-          id: "t5",          name: "Elena R.",          handle: "@elena",          testimonial: "A transformation that far exceeded our original KPI goals.",          imageSrc: "https://webuild-dev.s3.eu-north-1.amazonaws.com/users/user_3Bhd3tnR6Ef3j2OxNQUqTKBTN2s/professional-headshot-of-a-business-exec-1774945182140-b28a8a84.png"},
+          id: "t5",          name: "Elena R.",          handle: "@elena",          testimonial: "A transformation that far exceeded our original KPI goals.",          imageSrc: "https://webuild-dev.s3.eu-north-1.amazonaws.com/users/user_3Bhd3tnR6Ef3j2OxNQUqTKBTN2s/professional-headshot-of-a-business-exec-1774945182140-b28a8a84.png?_wi=2"},
       ]}
       title="Voices of Success"
       description="What our clients say after scaling with us."
