@@ -77,7 +77,7 @@ export default function LandingPage() {
       <FeatureCardTwentyOne
       useInvertedBackground={false}
       title="Specialized Social Services"
-      description="Premium service suites for rapid brand expansion."
+      description="Tailored social blueprints engineered for hyper-growth and market dominance"
       accordionItems={[
         {
           id: "s1",          title: "Social Strategy",          content: "Comprehensive blueprints to dominate your market niche."},
