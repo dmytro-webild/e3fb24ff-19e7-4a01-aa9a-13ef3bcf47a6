@@ -36,7 +36,7 @@ export default function AboutPage() {
             <MediaAbout
                 title="About AgencyElite"
                 description="We are a team of social media strategists, content creators, and data analysts dedicated to building high-growth social identities for premium brands."
-                imageSrc="https://webuild-dev.s3.eu-north-1.amazonaws.com/users/user_3Bhd3tnR6Ef3j2OxNQUqTKBTN2s/professional-team-working-in-a-modern-lu-1774945182632-8b571e7d.png"
+                imageSrc="https://webuild-dev.s3.eu-north-1.amazonaws.com/users/user_3Bhd3tnR6Ef3j2OxNQUqTKBTN2s/professional-team-working-in-a-modern-lu-1774945182632-8b571e7d.png?_wi=2"
                 useInvertedBackground={false}
             />
         </div>
