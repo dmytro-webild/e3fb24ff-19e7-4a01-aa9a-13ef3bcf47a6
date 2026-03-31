@@ -47,10 +47,10 @@ export default function LandingPage() {
       buttons={[{ text: "Apply for Consultation", href: "#contact" }]}
       carouselItems={[
         { id: "c1", imageSrc: "https://webuild-dev.s3.eu-north-1.amazonaws.com/users/user_3Bhd3tnR6Ef3j2OxNQUqTKBTN2s/a-high-end-premium-social-media-agency-h-1774945183013-4b126bd4.png?_wi=1" },
-        { id: "c2", imageSrc: "https://webuild-dev.s3.eu-north-1.amazonaws.com/users/user_3Bhd3tnR6Ef3j2OxNQUqTKBTN2s/professional-team-working-in-a-modern-lu-1774945182632-8b571e7d.png" },
-        { id: "c3", imageSrc: "https://webuild-dev.s3.eu-north-1.amazonaws.com/users/user_3Bhd3tnR6Ef3j2OxNQUqTKBTN2s/iconographic-representation-of-social-me-1774945182177-a898ed98.png" },
+        { id: "c2", imageSrc: "https://webuild-dev.s3.eu-north-1.amazonaws.com/users/user_3Bhd3tnR6Ef3j2OxNQUqTKBTN2s/professional-team-working-in-a-modern-lu-1774945182632-8b571e7d.png?_wi=1" },
+        { id: "c3", imageSrc: "https://webuild-dev.s3.eu-north-1.amazonaws.com/users/user_3Bhd3tnR6Ef3j2OxNQUqTKBTN2s/iconographic-representation-of-social-me-1774945182177-a898ed98.png?_wi=1" },
         { id: "c4", imageSrc: "https://webuild-dev.s3.eu-north-1.amazonaws.com/users/user_3Bhd3tnR6Ef3j2OxNQUqTKBTN2s/creative-content-strategy-concept-floati-1774945187013-00039eff.png?_wi=1" },
-        { id: "c5", imageSrc: "https://webuild-dev.s3.eu-north-1.amazonaws.com/users/user_3Bhd3tnR6Ef3j2OxNQUqTKBTN2s/advertising-performance-concept-digital--1774945182794-01987f17.png" },
+        { id: "c5", imageSrc: "https://webuild-dev.s3.eu-north-1.amazonaws.com/users/user_3Bhd3tnR6Ef3j2OxNQUqTKBTN2s/advertising-performance-concept-digital--1774945182794-01987f17.png?_wi=1" },
         { id: "c6", imageSrc: "https://webuild-dev.s3.eu-north-1.amazonaws.com/users/user_3Bhd3tnR6Ef3j2OxNQUqTKBTN2s/professional-headshot-of-a-business-exec-1774945182140-b28a8a84.png" }
       ]}
     />
