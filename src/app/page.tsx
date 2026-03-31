@@ -45,7 +45,7 @@ export default function LandingPage() {
 
   <div id="hero" data-section="hero">
       <HeroBillboardRotatedCarousel
-      title="Scaling Brands Through Premium Social Strategy"
+      title="Architecting Premium Social Narratives"
       description="We architect high-impact social media narratives for the world's most ambitious brands. Data-driven, creative-first, and results-obsessed."
       background={{ variant: "rotated-rays-animated" }}
       buttons={[{ text: "Start Partnership", href: "#contact" }]}
