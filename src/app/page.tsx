@@ -105,6 +105,7 @@ export default function LandingPage() {
         {
           id: "m3",          value: "45+",          description: "Vetted Brand Partners"},
       ]}
+      valueClassName="font-bold text-3xl md:text-4xl"
       title="Real-World Impact"
       description="Quantifiable growth for premium partners."
       buttons={[
