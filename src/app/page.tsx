@@ -161,7 +161,7 @@ export default function LandingPage() {
       background={{
         variant: "plain"}}
       tag="Inquiry"
-      title="Begin Your Agency Journey"
+      title="Secure Your Partnership"
       description="Apply for a partnership consultation. Only 2 openings currently available."
     />
   </div>
